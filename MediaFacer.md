@@ -1,0 +1,3 @@
+Welcome to the MediaFacer_Kotlin wiki!
+
+MediaFacer kotlin is and android library built on the Android  Mediastore API to simplify the task of retrieving media content types seamlessly with support for both internal and external content mediums on an android device.  MediaFacer is here to facilitate building android media applications. MediaFacer also supports pagination of media content out of the box while quering items, see MediaFacer java here https://github.com/CodeBoy722/MediaFacer
